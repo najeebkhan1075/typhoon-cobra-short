@@ -1,0 +1,147 @@
+{
+ "full_duration": 61.409375,
+ "sentence_sum_raw": 67.120916,
+ "scale": 0.9149066886989445,
+ "sentences": [
+  {
+   "sentence": "In December nineteen forty-four, a typhoon sank three American destroyers without firing a shot.",
+   "start": 0.0,
+   "end": 4.841,
+   "duration": 4.841,
+   "words": 14
+  },
+  {
+   "sentence": "It was not an enemy fleet.",
+   "start": 4.841,
+   "end": 6.727,
+   "duration": 1.886,
+   "words": 6
+  },
+  {
+   "sentence": "It was the weather.",
+   "start": 6.727,
+   "end": 8.016,
+   "duration": 1.289,
+   "words": 4
+  },
+  {
+   "sentence": "Admiral William Halsey's Third Fleet was east of Luzon, refuelling after air raids on the Philippines.",
+   "start": 8.016,
+   "end": 12.775,
+   "duration": 4.759,
+   "words": 16
+  },
+  {
+   "sentence": "The destroyers were thirsty, some with fuel tanks almost empty.",
+   "start": 12.775,
+   "end": 15.745,
+   "duration": 2.97,
+   "words": 10
+  },
+  {
+   "sentence": "Warnings were wrong, and the fleet stayed on station as the sea rose.",
+   "start": 15.745,
+   "end": 18.688,
+   "duration": 2.943,
+   "words": 13
+  },
+  {
+   "sentence": "Winds reached a hundred miles an hour.",
+   "start": 18.688,
+   "end": 20.52,
+   "duration": 1.832,
+   "words": 7
+  },
+  {
+   "sentence": "Some ships rolled more than seventy degrees.",
+   "start": 20.52,
+   "end": 22.921,
+   "duration": 2.401,
+   "words": 7
+  },
+  {
+   "sentence": "Hull, Monaghan and Spence capsized or flooded through their funnels and sank.",
+   "start": 22.921,
+   "end": 26.433,
+   "duration": 3.512,
+   "words": 12
+  },
+  {
+   "sentence": "Aircraft were swept from carrier decks, and nine more warships were badly damaged.",
+   "start": 26.433,
+   "end": 30.271,
+   "duration": 3.838,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, two captains pumped seawater into their empty fuel tanks and rode it out.",
+   "start": 30.271,
+   "end": 34.19,
+   "duration": 3.919,
+   "words": 14
+  },
+  {
+   "sentence": "Unluckily, top-heavy destroyers with little fuel had almost nothing holding them upright.",
+   "start": 34.19,
+   "end": 37.946,
+   "duration": 3.756,
+   "words": 12
+  },
+  {
+   "sentence": "It is like an empty bottle in a bathtub.",
+   "start": 37.946,
+   "end": 40.347,
+   "duration": 2.401,
+   "words": 9
+  },
+  {
+   "sentence": "Add water low inside, and it stops tipping so easily.",
+   "start": 40.347,
+   "end": 43.182,
+   "duration": 2.835,
+   "words": 10
+  },
+  {
+   "sentence": "Weight near the bottom is what keeps a ship steady.",
+   "start": 43.182,
+   "end": 45.501,
+   "duration": 2.32,
+   "words": 10
+  },
+  {
+   "sentence": "Seven hundred and ninety sailors died.",
+   "start": 45.501,
+   "end": 47.441,
+   "duration": 1.94,
+   "words": 6
+  },
+  {
+   "sentence": "A Navy inquiry put the main responsibility on Halsey, though it called his mistakes errors of judgement under wartime pressure.",
+   "start": 47.441,
+   "end": 53.421,
+   "duration": 5.979,
+   "words": 20
+  },
+  {
+   "sentence": "One small escort, Tabberer, lost her mast and radio, yet stayed and rescued fifty-five men.",
+   "start": 53.421,
+   "end": 58.315,
+   "duration": 4.895,
+   "words": 15
+  },
+  {
+   "sentence": "The storm had no guns.",
+   "start": 58.315,
+   "end": 60.12,
+   "duration": 1.805,
+   "words": 5
+  },
+  {
+   "sentence": "It did not need any.",
+   "start": 60.12,
+   "end": 61.409,
+   "duration": 1.289,
+   "words": 5
+  }
+ ]
+}

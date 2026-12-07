@@ -1,0 +1,13 @@
+{
+ "duration_s": 61.409,
+ "flash": [240, 244],
+ "fps": 30,
+ "note": "1 hook destroyer rolling in typhoon rain/spray, 2 fleet refuelling east of Luzon, 3 sea rises wind roll, 4 capsizing distant + carrier aircraft swept, 5 luckily ballast captains golden deck, 6 unluckily top-heavy rolling, 7 bathtub toy-boat analogy, 8 memorial wreath toll + inquiry, 9 Tabberer rescue sailors deck, 10 callback memorial golden calm sea",
+ "shots": [
+  {"id": 1, "a": 0, "b": 240}, {"id": 2, "a": 240, "b": 472},
+  {"id": 3, "a": 472, "b": 688}, {"id": 4, "a": 688, "b": 908},
+  {"id": 5, "a": 908, "b": 1026}, {"id": 6, "a": 1026, "b": 1138},
+  {"id": 7, "a": 1138, "b": 1365}, {"id": 8, "a": 1365, "b": 1603},
+  {"id": 9, "a": 1603, "b": 1749}, {"id": 10, "a": 1749, "b": 1842}
+ ]
+}

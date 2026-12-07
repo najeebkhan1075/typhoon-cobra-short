@@ -1,0 +1,7 @@
+# Build notes
+- Facts verified 2026-12-06 (Wikipedia, World History Project, HistoryNet): Typhoon Cobra Dec 1944, Halsey Third Fleet east of Luzon refuelling, wrong warnings, 100 mph winds, rolls >70 degrees, Spence/Hull/Monaghan sank, 790 sailors died, 9 warships damaged, 146 aircraft lost, Hickox/Maddox seawater ballast saved themselves, Tabberer rescued 55 of 93, inquiry blamed Halsey (errors of judgement, no negligence).
+- Template schoolhouse-blizzard-short; blue sea, grey destroyer rolling + rain streaks + foam spray, fleet boats, sailors on deck platform, bathtub toy-boat analogy shot 7, memorial wreath 8/10, Tabberer rescue 9. Sensitive: no bodies/death jokes, capsizing distant, toll over wreath.
+- Script 208 words 20 sentences, voice avocado_v2:vdc_3756 speed135, 61.409s, 1842 frames, scale 0.9149. Mix -14.0 LUFS, true peak -1.2 dBTP, music +3 / SFX -6.
+- Shots: 0-240 hook storm, 240-472 fleet refuel, 472-688 sea rises/roll, 688-908 capsizing/aircraft, 908-1026 luckily ballast, 1026-1138 unluckily top-heavy, 1138-1365 bathtub analogy, 1365-1603 memorial/inquiry, 1603-1749 Tabberer, 1749-1842 callback.
+- Fix rounds: cameras pulled back/up (boat cropped), pushK starts reset to shot starts, deck platform + sailors moved foreground, spray/rain enlarged then spray shrunk, marsh/sea colours, pond analogy moved far from sea shots, bowl/toy-boat shrunk, sailors scaled up.
+- On finish verify exactly 1842 frames, 1440x2560, 30fps, ending, blackdetect; save out/typhoon/video.mp4; Release v1.0; numbered delivery + Drive "3D 2k shorts" + title/hashtags.
